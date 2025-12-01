@@ -1,0 +1,102 @@
+----Work Log---------------------------
+⭐🔵🔴🟢📑
+
+⭐Figure out how Pygame works
+	🔵Copy over sample loop and experiment
+⭐Build file structure
+	🔵ant.py
+	🔵food.py
+	🔵main.py
+⭐Watch Sebastian Lauge Video
+⭐build ant.py
+	🔵__init__
+	🔵Names
+	🔵move() 📑Just assign random numbers and update position
+⭐build food.pt
+	🔵__init__
+⭐update_ants() 📑I just want to see them move in straight line in random directions 
+	🔵build object list
+	🔵tweak settings
+⭐build ants.update.direction
+	🔵figure out what direction means
+		🔴use the coefficient of radiens
+	🔵just use cos|sin(dir*)*speed
+	🔵randomize it!
+⭐Stop ants from walking off of screen
+	🔵Get screen_size
+		🔴screeninfo?
+		🔴pygame.display
+	🔵Calculate ant position relative to screenedges
+	🔵create a coefficient that increases exponentially the closer to screen edge but with direction
+		📑not working...
+		🔴create a working test for debugging
+			🟢learn how to display text
+		🔴change from radians...
+		🔴learn about vectors
+		🔴Learn about dot_product
+		🔴Use pygame.Vector2
+	🔵Tweak numbers
+⭐Create ant food interactions
+	🔵learn how collisions work
+	🔵create food.move
+	🔵change all classes us use pygame.Rect()
+	🔵create thingsDictionary
+	🔵create collision_checking loop
+	🔵create Food.move()
+	🔵create interactions
+⭐Create Nest.py
+	🔵__init__
+	🔵diplay_text() inside update loop
+	🔵debugging!
+⭐Create Nest/ant/food interactions
+	🔵Get used food to delete
+	📑Persistant Bug
+⭐Create Pheromone class
+	🔵__init__
+	🔵initial adjusting
+⭐Pheramones should fade
+	🔵figure out the fading
+	🔵create Pheramone.Fade()
+⭐Pheramone colors!
+	🔵add fading colors
+⭐Ant sight
+	🔵Watch Sebastian lauge again
+	🔵Learn more about Pygame.rect
+	🔵create ant.sightBox
+	🔵Completely refactor check_collisions to also check for sight
+	🔵separate lists so I don't delete anything and to optimize
+⭐Ant attraction
+	🔵Figure out if objects are in front of ants
+	🔵make a function for it!
+	🔵work of pheromones
+	🔵DivByZero error!
+⭐refactoring main.py
+	🔵adjust how objects are stored and iterated over
+⭐Troubleshoot ant attraction
+	🔵DivByZero error!
+	🔵change direction using pygame.Vector2 functions
+	🔵change rotation instead
+	🔵work on Pheramone interactions
+⭐fix Pheramone bugs
+	🔵Create lots of debug statements and change the order of where I del self
+⭐fix food bugs
+	🔵Change the order of del self and also change how the lists work
+	🔵add some try/error loops
+	🔵add __str__ to all classes for better checking
+⭐Get ants to actually optimize!
+	🔵mess with a lot of coefficients
+	🔵Change food size
+	🔵Adjust ants Wanderlust
+	🔵change food init so there is more
+	🔵Add more ants
+	🔵Fix loops of death
+⭐Create program opInfo()
+	🔵Create a opInfo() decorator to generate data to eventually optimize better
+	🔵Figure out how to pass arguments into a wrapper
+		📑it was just a syntax error
+	🔵Wrapp all functions
+	🔵Create an infinite generator for frame counting 
+	🔵On program shutdown save plt.plots(
+	🔵Add all the plots on same plot with colors
+
+		
